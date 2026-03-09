@@ -1,0 +1,100 @@
+/* Reset */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background: linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* Main Container */
+.container{
+    background:white;
+    width:70%;
+    padding:40px;
+    border-radius:12px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Title */
+h1{
+    text-align:center;
+    color:#333;
+    margin-bottom:25px;
+}
+
+/* Form */
+form{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:30px;
+}
+
+/* Input Field */
+input[type="text"]{
+    width:60%;
+    padding:12px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:16px;
+}
+
+/* Button */
+button{
+    padding:12px 20px;
+    background:#4facfe;
+    border:none;
+    border-radius:6px;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0084ff;
+}
+
+/* Sections */
+.section{
+    margin-top:20px;
+    padding:20px;
+    border-radius:8px;
+    background:#f7f9fc;
+}
+
+/* Section titles */
+.section h2{
+    margin-bottom:10px;
+    color:#222;
+}
+
+/* Text */
+p{
+    line-height:1.6;
+    color:#444;
+}
+
+/* Responsive */
+@media(max-width:768px){
+    .container{
+        width:90%;
+    }
+
+    form{
+        flex-direction:column;
+    }
+
+    input[type="text"]{
+        width:100%;
+    }
+}

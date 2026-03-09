@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>LearnSphere - AI ML Learning</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<h1>LearnSphere: AI-Powered ML Tutor</h1>
+
+<form method="POST">
+    <input type="text" name="topic" placeholder="Enter ML topic (e.g., Neural Networks)" required>
+    <button type="submit">Learn</button>
+</form>
+
+{% if explanation %}
+<h2>Explanation</h2>
+<p>{{ explanation }}</p>
+{% endif %}
+
+{% if quiz %}
+<h2>Quiz</h2>
+<p>{{ quiz }}</p>
+{% endif %}
+
+</body>
+</html>
